@@ -1,0 +1,1 @@
+-keep class com.flip6.covermain.xposed.** { *; }
